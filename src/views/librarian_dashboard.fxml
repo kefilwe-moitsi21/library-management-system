@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controllers.LibrarianDashboardController"
+            prefWidth="800" prefHeight="500"
+            style="-fx-background-color: linear-gradient(to bottom, #1f2d3d, #0e141a);">
+
+    <!-- TOP BAR -->
+    <top>
+        <HBox style="-fx-background-color: #34495e;"
+              alignment="CENTER_LEFT"
+              spacing="20">
+            <padding>
+                <Insets top="15" right="20" bottom="15" left="20"/>
+            </padding>
+            <Label text="Librarian Dashboard"
+                   style="-fx-text-fill: white; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+        </HBox>
+    </top>
+
+    <!-- LEFT MENU -->
+    <left>
+        <VBox spacing="12" style="-fx-background-color: #ecf0f1;">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+            <Button text="Manage Books" prefWidth="150" onAction="#openManageBooks"/>
+            <Button text="Borrow Book" prefWidth="150" onAction="#openBorrowBook"/>
+            <Button text="Return Book" prefWidth="150" onAction="#openReturnBook"/>
+            <Button text="Add Borrower" prefWidth="150" onAction="#openAddBorrower"/>
+            <Button fx:id="logoutButton" text="Logout" prefWidth="150" onAction="#logout"/>
+        </VBox>
+    </left>
+
+    <!-- MAIN CONTENT -->
+    <center>
+        <Label text="Welcome Librarian!"
+               style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+    </center>
+
+</BorderPane>
